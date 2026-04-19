@@ -1,0 +1,18 @@
+{
+  "num_records": 160,
+  "metrics": {
+    "attribute_recovery_risk": 0.0,
+    "cloud_latency_ms": 0.0,
+    "cloud_response_bytes": 0.0,
+    "edge_latency_ms": 2640.7674181323273,
+    "inference_quality": 5.488260625,
+    "reference_coverage": 0.3315950022200022,
+    "session_linkage_risk": 0.0,
+    "token_overlap": 0.3315950022200022,
+    "total_latency_ms": 2640.7674181323273,
+    "upload_bytes": 0.0
+  },
+  "route_distribution": {
+    "edge": 1.0
+  }
+}

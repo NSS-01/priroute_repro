@@ -1,0 +1,26 @@
+{
+  "num_records": 160,
+  "metrics": {
+    "attribute_recovery_risk": 0.1925,
+    "cloud_draft_valid": 0.00625,
+    "cloud_generation_ms": 1761.0051184921758,
+    "cloud_latency_ms": 3185.236704194176,
+    "cloud_response_bytes": 1037.03125,
+    "edge_latency_ms": 1353.6980126715207,
+    "edge_reconstruction_ms": 1353.6980126715207,
+    "inference_quality": 2.16875,
+    "inference_quality_source": 1.0,
+    "obfuscation_ms": 0.15443209813383874,
+    "reference_coverage": 0.13705405705405704,
+    "routing_ms": 0.01711946097202599,
+    "sensitivity_profiling_ms": 0.6467139937740285,
+    "session_linkage_risk": 0.5759782199643328,
+    "token_overlap": 0.13705405705405704,
+    "total_latency_ms": 4538.934716865697,
+    "upload_bytes": 1260.3875
+  },
+  "route_distribution": {
+    "medium": 0.75,
+    "low": 0.25
+  }
+}

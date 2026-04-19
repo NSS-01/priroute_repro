@@ -1,0 +1,13 @@
+# Local environment files
+priroute.env
+.env
+config/priroute.env
+config/.env
+
+# Generated outputs
+outputs/reproduction/
+outputs/cache/
+
+# Python cache files
+__pycache__/
+*.pyc

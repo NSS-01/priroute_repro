@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "priroute-experiments"
+version = "0.1.0"
+description = "Minimal experiment framework for PriRoute"
+requires-python = ">=3.10"
+dependencies = [
+  "accelerate>=0.34.2",
+  "matplotlib>=3.9.2",
+  "numpy>=1.26.4",
+  "openai>=1.47.0",
+  "pandas>=2.2.2",
+  "pyyaml>=6.0.2",
+  "scikit-learn>=1.5.1",
+  "torch>=2.4.1",
+  "transformers>=4.45.1",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
